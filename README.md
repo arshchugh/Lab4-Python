@@ -125,6 +125,7 @@ Missing values filled: 2
 Category Averages:
 Fruit 15.00
 Vegetable 30.00
+Cleaned data saved successfully.
 ```
 
 ### Sample 2
@@ -142,6 +143,7 @@ Missing values filled: 0
 Category Averages:
 Apple 20.00
 Banana 30.00
+Cleaned data saved successfully.
 ```
 
 ### Sample 3
@@ -162,6 +164,7 @@ Category Averages:
 A 10.00
 B 30.00
 C 40.00
+Cleaned data saved successfully.
 ```
 
 ## Files Included
